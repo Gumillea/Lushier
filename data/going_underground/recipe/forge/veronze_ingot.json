@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:components",
+      "items": "minecraft:structure_block",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.ancient_corallite', 'italic': false }",
+        "minecraft:custom_model_data": 1050200,
+        "minecraft:rarity": "common"
+      }
+    },
+    {
+      "type": "forge:components",
+      "items": "minecraft:structure_block",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.ancient_corallite', 'italic': false }",
+        "minecraft:custom_model_data": 1050200,
+        "minecraft:rarity": "common"
+      }
+    },
+    {
+      "type": "forge:components",
+      "items": "minecraft:structure_block",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.ancient_corallite', 'italic': false }",
+        "minecraft:custom_model_data": 1050200,
+        "minecraft:rarity": "common"
+      }
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    }
+  ],
+  "result": {
+    "id": "minecraft:structure_block",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_ingot', 'italic': false }",
+      "minecraft:custom_model_data": 1050201,
+      "minecraft:rarity": "common"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "type": "neoforge:components",
+      "items": "minecraft:jigsaw",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.glowdew', 'italic': false }",
+        "minecraft:custom_model_data": 1050202,
+        "minecraft:rarity": "common"
+      }
+    },
+    "M": {
+      "item": "minecraft:moss_block"
+    },
+    "X": {
+      "type": "neoforge:components",
+      "items": "minecraft:structure_block",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.minecraft.smithing_template', 'italic': false }",
+        "minecraft:lore": [
+          "{'translate':'upgrade.going_underground.veronze_upgrade','color':'gray','italic':false}",
+          "{'text':''}",
+          "{'translate':'item.minecraft.smithing_template.applies_to','color':'gray','italic':false}",
+          "[{'text':' '},{'translate':'item.going_underground.smithing_template.veronze_upgrade.applies_to','color':'blue','italic':false}]",
+          "{'translate':'item.minecraft.smithing_template.ingredients','color':'gray','italic':false}",
+          "[{'text':' '},{'translate':'item.going_underground.veronze_ingot','color':'blue','italic':false}]"
+        ],
+        "minecraft:custom_model_data": 1050300,
+        "minecraft:rarity": "common"
+      }
+    }
+  },
+  "pattern": [
+    "GXG",
+    "GMG",
+    "GGG"
+  ],
+  "result": {
+    "id": "minecraft:structure_block",
+    "count": 2,
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.minecraft.smithing_template', 'italic': false }",
+      "minecraft:lore": [
+        "{'translate':'upgrade.going_underground.veronze_upgrade','color':'gray','italic':false}",
+        "{'text':''}",
+        "{'translate':'item.minecraft.smithing_template.applies_to','color':'gray','italic':false}",
+        "[{'text':' '},{'translate':'item.going_underground.smithing_template.veronze_upgrade.applies_to','color':'blue','italic':false}]",
+        "{'translate':'item.minecraft.smithing_template.ingredients','color':'gray','italic':false}",
+        "[{'text':' '},{'translate':'item.going_underground.veronze_ingot','color':'blue','italic':false}]"
+      ],
+      "minecraft:custom_model_data": 1050300,
+      "minecraft:rarity": "common"
+    }
+  }
+}

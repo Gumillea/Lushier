@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "type": "neoforge:components",
+      "items": "minecraft:jigsaw",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.glowdew', 'italic': false }",
+        "minecraft:custom_model_data": 1050202,
+        "minecraft:rarity": "common"
+      }
+    },
+    [
+      {
+        "item": "minecraft:coal"
+      },
+      {
+        "item": "minecraft:charcoal"
+      }
+    ],
+    {
+      "item": "minecraft:flint"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:fire_charge"
+  }
+}

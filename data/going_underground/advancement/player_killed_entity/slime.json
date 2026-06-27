@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "consume": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:slime",
+          "nbt": {
+            "Tags": [
+              "gloome"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "going_underground:gloome/start"
+  }
+}

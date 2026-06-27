@@ -1,0 +1,2 @@
+execute if block ~ ~ ~ minecraft:tuff_slab[type=double] run return run function going_underground:veronze_block/slab/check_slab
+execute positioned ^ ^ ^0.1 if entity @s[distance=..6] run return run function going_underground:veronze_block/slab/raycast

@@ -1,0 +1,32 @@
+{
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "going_underground:tent/green",
+        "processors": "going_underground:lush_ruins_archaeology_tent",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "going_underground:tent/green_and_grey",
+        "processors": "going_underground:lush_ruins_archaeology_tent",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "going_underground:tent/grey",
+        "processors": "going_underground:lush_ruins_archaeology_tent",
+        "projection": "rigid"
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

@@ -1,0 +1,38 @@
+{
+  "enchantment.going_underground.germination": "Germination",
+  "enchantment.going_underground.germination.desc": "When held in a brightly lit environment, it slowly restores its durability.",
+
+  "item.going_underground.music_disc_butterfly": "Music Disc",
+  "item.going_underground.music_disc_butterfly.desc": "Kate Kody - Butterfly",
+  "jukebox_song.going_underground.butterfly": "Kate Kody - Butterfly",
+
+  "item.going_underground.ancient_corallite": "Ancient Corallite",
+  "item.going_underground.glowdew": "Glowdew",
+  "item.going_underground.veronze_ingot": "Veronze Ingot",
+  "item.going_underground.veronze_block": "Veronze Block",
+
+  "item.going_underground.cave_vintage": "Underground Vintage",
+  "item.going_underground.cave_cone": "Cave Cone",
+  "item.going_underground.dripleaf_roll": "Dripleaf Roll",
+  "item.going_underground.moss_pie": "Moss Pie",
+  "item.going_underground.moss_pie_slice": "Slice of Moss Pie",
+  "item.going_underground.pickled_mysterious_fish": "Pickled Mysterious Fish",
+  "item.going_underground.veronze_apple": "Veronze Apple",
+
+  "item.going_underground.veronze_axe": "Veronze Axe",
+  "item.going_underground.veronze_hoe": "Veronze Hoe",
+  "item.going_underground.veronze_pickaxe": "Veronze Pickaxe",
+  "item.going_underground.veronze_shovel": "Veronze Shovel",
+  "item.going_underground.veronze_sword": "Veronze Sword",
+  "item.going_underground.veronze_shears": "Veronze Shears",
+  "item.going_underground.smithing_template.veronze_upgrade.additions_slot_description": "Add Veronze Ingot",
+  "item.going_underground.smithing_template.veronze_upgrade.applies_to": "Wooden Tools & Shears",
+  "item.going_underground.smithing_template.veronze_upgrade.base_slot_description": "Add wooden tool or shears",
+
+  "item.going_underground.gleaming_scepter": "Scepter of Gleaming",
+  "item.going_underground.flareball": "Flareball",
+  "item.going_underground.gentle_flareball": "Gentle Flareball",
+  "item.going_underground.vigilant_flareball": "Vigilant Flareball",
+
+  "upgrade.going_underground.veronze_upgrade": "Veronze Upgrade"
+}

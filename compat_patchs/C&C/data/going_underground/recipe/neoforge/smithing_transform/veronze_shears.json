@@ -1,0 +1,86 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "type": "neoforge:components",
+    "items": "minecraft:structure_block",
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_ingot', 'italic': false }",
+      "minecraft:custom_model_data": 1050201,
+      "minecraft:rarity": "common"
+    }
+  },
+  "base": {
+    "item": "minecraft:shears"
+  },
+  "result": {
+    "id": "minecraft:shears",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_shears', 'color': '#60f885', 'italic': false }",
+      "minecraft:custom_model_data": 2050303,
+      "minecraft:rarity": "common",
+      "minecraft:enchantments": {
+        "going_underground:germination": 1
+      },
+      "minecraft:enchantment_glint_override": false,
+      "minecraft:tool": {
+        "rules": [
+          {
+            "speed": 20,
+            "blocks": "minecraft:cobweb",
+            "correct_for_drops": true
+          },
+          {
+            "speed": 20,
+            "blocks": "#minecraft:leaves"
+          },
+          {
+            "speed": 8,
+            "blocks": "#minecraft:wool"
+          },
+          {
+            "speed": 4,
+            "blocks": [
+              "minecraft:vine",
+              "minecraft:glow_lichen"
+            ]
+          }
+        ]
+      },
+      "minecraft:max_damage": 550,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:generic.attack_damage",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "mainhand",
+          "id": "minecraft:base_attack_damage"
+        },
+        {
+          "type": "minecraft:generic.attack_speed",
+          "amount": 1,
+          "operation": "add_value",
+          "slot": "mainhand",
+          "id": "minecraft:base_attack_speed"
+        }
+      ]
+    }
+  },
+  "template": {
+    "type": "neoforge:components",
+    "items": "minecraft:structure_block",
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.minecraft.smithing_template', 'italic': false }",
+      "minecraft:lore": [
+        "{'translate':'upgrade.going_underground.veronze_upgrade','color':'gray','italic':false}",
+        "{'text':''}",
+        "{'translate':'item.minecraft.smithing_template.applies_to','color':'gray','italic':false}",
+        "[{'text':' '},{'translate':'item.going_underground.smithing_template.veronze_upgrade.applies_to','color':'blue','italic':false}]",
+        "{'translate':'item.minecraft.smithing_template.ingredients','color':'gray','italic':false}",
+        "[{'text':' '},{'translate':'item.going_underground.veronze_ingot','color':'blue','italic':false}]"
+      ],
+      "minecraft:custom_model_data": 1050300,
+      "minecraft:rarity": "common"
+    }
+  }
+}

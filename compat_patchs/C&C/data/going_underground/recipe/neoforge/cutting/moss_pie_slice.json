@@ -1,0 +1,59 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "items": "minecraft:structure_block",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.moss_pie', 'italic': false }",
+        "minecraft:custom_model_data": 1050102,
+        "minecraft:rarity": "common"
+      }
+    }
+  ],
+  "result": [
+    {
+      "item":
+      {
+        "id": "minecraft:structure_block",
+        "count": 4,
+        "components": {
+          "minecraft:item_name": "{ 'translate': 'item.going_underground.moss_pie_slice', 'italic': false }",
+          "minecraft:custom_model_data": 1050103,
+          "minecraft:food": {
+            "nutrition": 1,
+            "saturation": 0.6,
+            "can_always_eat": false,
+            "effects": [
+              {
+                "effect": {
+                  "id": "minecraft:glowing",
+                  "amplifier": 0,
+                  "duration": 50
+                }
+              },
+              {
+                "effect": {
+                  "id": "minecraft:regeneration",
+                  "amplifier": 0,
+                  "duration": 50
+                }
+              }
+            ]
+          },
+          "minecraft:rarity": "common",
+          "minecraft:max_stack_size": 64
+        }
+      }
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:item_ability",
+      "action": "knife_dig"
+    },
+    {
+      "tag": "c:tools/knife"
+    }
+  ]
+}

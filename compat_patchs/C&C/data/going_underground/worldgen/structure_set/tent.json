@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "going_underground:tent",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 613802947,
+    "separation": 11,
+    "spacing": 12,
+    "spread_type": "triangular"
+  }
+}

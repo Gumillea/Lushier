@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/jigsaw",
+  "overrides": [
+    { "predicate": { "custom_model_data": 1050202 }, "model": "going_underground:item/glowdew"},
+    { "predicate": { "custom_model_data": 1050203 }, "model": "going_underground:item/flareball"},
+    { "predicate": { "custom_model_data": 1050204 }, "model": "going_underground:item/vigilant_flareball"},
+    { "predicate": { "custom_model_data": 1050205 }, "model": "going_underground:item/gentle_flareball"}
+  ]
+}

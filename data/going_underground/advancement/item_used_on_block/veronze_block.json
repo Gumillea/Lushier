@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "used_oak_planks": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:structure_void",
+              "components": {
+                "minecraft:custom_model_data": 1050400
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "going_underground:veronze_block/start"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "type": "forge:components",
+      "items": "minecraft:structure_block",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_ingot', 'italic': false }",
+        "minecraft:custom_model_data": 1050201,
+        "minecraft:rarity": "common"
+      }
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:structure_void",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_block', 'color': '#60f885', 'italic': false }",
+      "minecraft:custom_model_data": 1050400,
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 2,
+                "min": 1
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:kelp",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 2,
+                "min": 1
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:tropical_fish",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 4,
+                "min": 1
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:gold_ingot"
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 4,
+                "min": 1
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:emerald"
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 2,
+                "min": 1
+              },
+              "function": "minecraft:set_count"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{ 'translate': 'item.going_underground.ancient_corallite', 'italic': false }",
+                "minecraft:custom_model_data": 1050200,
+                "minecraft:rarity": "common"
+              }
+            }
+          ],
+          "name": "minecraft:structure_block"
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{ 'translate': 'item.minecraft.smithing_template', 'italic': false }",
+                "minecraft:lore": [
+                  "{'translate':'upgrade.going_underground.veronze_upgrade','color':'gray','italic':false}",
+                  "{'text':''}",
+                  "{'translate':'item.minecraft.smithing_template.applies_to','color':'gray','italic':false}",
+                  "[{'text':' '},{'translate':'item.going_underground.smithing_template.veronze_upgrade.applies_to','color':'blue','italic':false}]",
+                  "{'translate':'item.minecraft.smithing_template.ingredients','color':'gray','italic':false}",
+                  "[{'text':' '},{'translate':'item.going_underground.veronze_ingot','color':'blue','italic':false}]"
+                ],
+                "minecraft:custom_model_data": 1050300,
+                "minecraft:rarity": "common"
+              }
+            }
+          ],
+          "name": "minecraft:structure_block"
+        }
+      ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 10,
+        "min": 5
+      }
+    }
+  ],
+  "random_sequence": "going_underground:chests/lush_shipwreck"
+}

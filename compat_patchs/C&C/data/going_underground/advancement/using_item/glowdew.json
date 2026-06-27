@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "consume": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:jigsaw",
+          "components": {
+            "minecraft:custom_model_data": 1050202
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "going_underground:glowdew/glowdew_used"
+  }
+}

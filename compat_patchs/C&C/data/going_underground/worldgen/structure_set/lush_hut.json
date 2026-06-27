@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "going_underground:lush_hut",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 145987236,
+    "separation": 12,
+    "spacing": 20,
+    "spread_type": "triangular"
+  }
+}

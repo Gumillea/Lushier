@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:components",
+      "items": "minecraft:structure_void",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_block', 'color': '#60f885', 'italic': false }",
+        "minecraft:custom_model_data": 1050400,
+        "minecraft:rarity": "rare"
+      }
+    }
+  ],
+  "result": {
+    "id": "minecraft:structure_block",
+    "count": 9,
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_ingot', 'italic': false }",
+      "minecraft:custom_model_data": 1050201,
+      "minecraft:rarity": "common"
+    }
+  }
+}

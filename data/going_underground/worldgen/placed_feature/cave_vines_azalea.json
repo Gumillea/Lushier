@@ -1,0 +1,26 @@
+{
+  "feature": "minecraft:cave_vine_in_moss",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 150
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate":
+      {
+        "type": "minecraft:matching_blocks",
+        "offset": [0,1,0],
+        "blocks": [
+          "minecraft:oak_log",
+          "minecraft:red_mushroom_block",
+          "minecraft:brown_mushroom_block"
+        ]
+      }
+
+    }
+  ]
+}

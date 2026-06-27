@@ -1,0 +1,24 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:structure_void",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_block', 'color': '#60f885', 'italic': false }",
+                "minecraft:custom_model_data": 1050400,
+                "minecraft:rarity": "rare",
+                "minecraft:max_stack_size": 64
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

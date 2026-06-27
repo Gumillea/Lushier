@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:structure_block",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{ 'translate': 'item.going_underground.music_disc_butterfly', 'italic': false }",
+                "minecraft:custom_model_data": 1050301,
+                "minecraft:jukebox_playable": {
+                  "song": "going_underground:butterfly",
+                  "show_in_tooltip": true
+                },
+                "minecraft:rarity": "uncommon",
+                "minecraft:max_stack_size": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

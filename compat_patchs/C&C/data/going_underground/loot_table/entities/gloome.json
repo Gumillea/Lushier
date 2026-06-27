@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 2,
+                "min": 0
+              },
+              "function": "minecraft:set_count"
+            },
+            {
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 1,
+                "min": 0
+              },
+              "enchantment": "minecraft:looting",
+              "function": "minecraft:enchanted_count_increase"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{ 'translate': 'item.going_underground.glowdew', 'italic': false }",
+                "minecraft:custom_model_data": 1050202,
+                "minecraft:rarity": "common",
+                "minecraft:food": {
+                  "nutrition": 0,
+                  "saturation": 0,
+                  "eat_seconds": 2147483648,
+                  "can_always_eat": true
+                }
+              }
+            }
+          ],
+          "name": "minecraft:jigsaw"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "going_underground:entities/gloome"
+}

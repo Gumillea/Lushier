@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "N": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "M": {
+      "item": "minecraft:netherrack"
+    },
+    "X": {
+      "type": "forge:components",
+      "items": "minecraft:structure_block",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.minecraft.smithing_template', 'italic': false }",
+        "minecraft:lore": [
+          "{'translate':'upgrade.going_underground.veronze_upgrade','color':'gray','italic':false}",
+          "{'text':''}",
+          "{'translate':'item.minecraft.smithing_template.applies_to','color':'gray','italic':false}",
+          "[{'text':' '},{'translate':'item.going_underground.smithing_template.veronze_upgrade.applies_to','color':'blue','italic':false}]",
+          "{'translate':'item.minecraft.smithing_template.ingredients','color':'gray','italic':false}",
+          "[{'text':' '},{'translate':'item.going_underground.veronze_ingot','color':'blue','italic':false}]"
+        ],
+        "minecraft:custom_model_data": 1050300,
+        "minecraft:rarity": "common"
+      }
+    }
+  },
+  "pattern": [
+    "DXD",
+    "DMD",
+    "DND"
+  ],
+  "result": {
+    "id": "minecraft:netherite_upgrade_smithing_template",
+    "count": 1
+  }
+}

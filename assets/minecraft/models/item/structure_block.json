@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:block/structure_block",
+  "overrides": [
+    { "predicate": { "custom_model_data": 1050100 }, "model": "going_underground:item/cave_vintage"},
+    { "predicate": { "custom_model_data": 1050101 }, "model": "going_underground:item/dripleaf_roll"},
+    { "predicate": { "custom_model_data": 1050102 }, "model": "going_underground:item/moss_pie"},
+    { "predicate": { "custom_model_data": 1050103 }, "model": "going_underground:item/moss_pie_slice"},
+    { "predicate": { "custom_model_data": 1050104 }, "model": "going_underground:item/pickled_mysterious_fish"},
+    { "predicate": { "custom_model_data": 1050105 }, "model": "going_underground:item/veronze_apple"},
+    { "predicate": { "custom_model_data": 1050106 }, "model": "going_underground:item/cave_cone"},
+
+    { "predicate": { "custom_model_data": 1050200 }, "model": "going_underground:item/ancient_corallite"},
+    { "predicate": { "custom_model_data": 1050201 }, "model": "going_underground:item/veronze_ingot"},
+
+    { "predicate": { "custom_model_data": 1050300 }, "model": "going_underground:item/veronze_upgrade_smithing_template"},
+    { "predicate": { "custom_model_data": 1050301 }, "model": "going_underground:item/music_disc_butterfly"}
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "type": "minecraft:archaeology",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:structure_block",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{ 'translate': 'item.minecraft.smithing_template', 'italic': false }",
+                "minecraft:lore": [
+                  "{'translate':'upgrade.going_underground.veronze_upgrade','color':'gray','italic':false}",
+                  "{'text':''}",
+                  "{'translate':'item.minecraft.smithing_template.applies_to','color':'gray','italic':false}",
+                  "[{'text':' '},{'translate':'item.going_underground.smithing_template.veronze_upgrade.applies_to','color':'blue','italic':false}]",
+                  "{'translate':'item.minecraft.smithing_template.ingredients','color':'gray','italic':false}",
+                  "[{'text':' '},{'translate':'item.going_underground.veronze_ingot','color':'blue','italic':false}]"
+                ],
+                "minecraft:custom_model_data": 1050300,
+                "minecraft:rarity": "common"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:structure_block",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{ 'translate': 'item.going_underground.ancient_corallite', 'italic': false }",
+                "minecraft:custom_model_data": 1050200,
+                "minecraft:rarity": "common"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:structure_block",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{ 'translate': 'item.going_underground.pickled_mysterious_fish', 'italic': false }",
+                "minecraft:custom_model_data": 1050104,
+                "minecraft:food": {
+                  "nutrition": 7,
+                  "saturation": 1,
+                  "can_always_eat": false,
+                  "effects": [
+                    {
+                      "effect": {
+                        "id": "minecraft:poison",
+                        "amplifier": 1,
+                        "duration": 200
+                      },
+                      "probability": 0.05
+                    },
+                    {
+                      "effect": {
+                        "id": "minecraft:nausea",
+                        "duration": 200
+                      },
+                      "probability": 0.05
+                    }
+                  ]
+                },
+                "minecraft:rarity": "common",
+                "minecraft:max_stack_size": 64
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:structure_block",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{ 'translate': 'item.going_underground.cave_vintage', 'italic': false }",
+                "minecraft:custom_model_data": 1050100,
+                "minecraft:food": {
+                  "nutrition": 2,
+                  "saturation": 0.4,
+                  "can_always_eat": true,
+                  "effects": [
+                    {
+                      "effect": {
+                        "id": "minecraft:glowing",
+                        "duration": 7200
+                      }
+                    },
+                    {
+                      "effect": {
+                        "id": "minecraft:absorption",
+                        "amplifier": 4,
+                        "duration": 200
+                      }
+                    },
+                    {
+                      "effect": {
+                        "id": "minecraft:nausea",
+                        "duration": 200
+                      }
+                    }
+                  ],
+                  "using_converts_to": {
+                    "id": "minecraft:glass_bottle"
+                  }
+                },
+                "minecraft:rarity": "common",
+                "minecraft:max_stack_size": 16
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:angler_pottery_sherd"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:miner_pottery_sherd"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:explorer_pottery_sherd"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shelter_pottery_sherd"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:structure_block",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "{ 'translate': 'item.going_underground.music_disc_butterfly', 'italic': false }",
+                "minecraft:custom_model_data": 1050301,
+                "minecraft:jukebox_playable": {
+                  "song": "going_underground:butterfly",
+                  "show_in_tooltip": true
+                },
+                "minecraft:rarity": "rare",
+                "minecraft:max_stack_size": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wild_armor_trim_smithing_template"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "going_underground:archaeology/lush_ruins_rare"
+}

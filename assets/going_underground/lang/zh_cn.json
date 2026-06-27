@@ -1,0 +1,37 @@
+{
+  "enchantment.going_underground.germination": "天然修复",
+  "enchantment.going_underground.germination.desc": "当被手持且处于光照充足的环境中时，缓慢修复自身耐久",
+
+  "item.going_underground.music_disc_butterfly": "音乐唱片",
+  "jukebox_song.going_underground.butterfly": "Kate Kody - Butterfly",
+
+  "item.going_underground.ancient_corallite": "远古珊瑚石",
+  "item.going_underground.glowdew": "明光露",
+  "item.going_underground.veronze_ingot": "郁铜锭",
+  "item.going_underground.veronze_block": "郁铜块",
+
+  "item.going_underground.cave_vintage": "地下佳酿",
+  "item.going_underground.cave_cone": "洞穴小食筒",
+  "item.going_underground.dripleaf_roll": "垂滴叶卷",
+  "item.going_underground.moss_pie": "苔藓派",
+  "item.going_underground.moss_pie_slice": "苔藓派切片",
+  "item.going_underground.pickled_mysterious_fish": "神秘腌鱼",
+  "item.going_underground.veronze_apple": "郁铜苹果",
+
+  "item.going_underground.veronze_axe": "郁铜斧",
+  "item.going_underground.veronze_hoe": "郁铜锄",
+  "item.going_underground.veronze_pickaxe": "郁铜镐",
+  "item.going_underground.veronze_shovel": "郁铜锹",
+  "item.going_underground.veronze_sword": "郁铜剑",
+  "item.going_underground.veronze_shears": "郁铜剪刀",
+  "item.going_underground.smithing_template.veronze_upgrade.additions_slot_description": "放入郁铜锭",
+  "item.going_underground.smithing_template.veronze_upgrade.applies_to": "木质工具与剪刀",
+  "item.going_underground.smithing_template.veronze_upgrade.base_slot_description": "放入木质工具或剪刀",
+
+  "item.going_underground.gleaming_scepter": "光耀权杖",
+  "item.going_underground.flareball": "照明弹",
+  "item.going_underground.gentle_flareball": "平和照明弹",
+  "item.going_underground.vigilant_flareball": "警觉照明弹",
+
+  "upgrade.going_underground.veronze_upgrade": "郁铜升级"
+}

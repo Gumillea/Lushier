@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "show_notification": true,
+  "ingredients": [
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "minecraft:spore_blossom"
+    },
+    {
+      "item": "minecraft:glow_berries"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    }
+  ],
+  "result": {
+    "id": "minecraft:structure_block",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.moss_pie', 'italic': false }",
+      "minecraft:custom_model_data": 1050102,
+      "minecraft:food": {
+        "nutrition": 4,
+        "saturation": 0.6,
+        "can_always_eat": false,
+        "effects": [
+          {
+            "effect": {
+              "id": "minecraft:glowing",
+              "amplifier": 0,
+              "duration": 200
+            }
+          },
+          {
+            "effect": {
+              "id": "minecraft:regeneration",
+              "amplifier": 0,
+              "duration": 200
+            }
+          }
+        ]
+      },
+      "minecraft:rarity": "common",
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

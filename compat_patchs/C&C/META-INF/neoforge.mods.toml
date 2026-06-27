@@ -1,0 +1,39 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="going_underground"
+version="1.0.0"
+displayName="Lushier"
+logoFile="pack.png"
+authors="Gumillea"
+description="An overhaul for the Lush Caves. New structures, new tools, and new adventures."
+
+[[dependencies.going_underground]]
+modId="neoforge"
+mandatory=false
+versionRange="[21,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.going_underground]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21,1.22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.going_underground]]
+modId="lithostitched"
+type = "required"
+versionRange="[1.7.9,)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.going_underground]]
+modId="caverns_and_chasms"
+type = "required"
+versionRange="[3.0.0,)"
+ordering="NONE"
+side="BOTH"

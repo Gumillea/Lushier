@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_effects",
+  "biomes": "minecraft:lush_caves",
+  "effects": {
+    "fog_color": 9285927,
+    "water_color": 8384718,
+    "particle": {
+      "options": {
+        "type": "minecraft:falling_dripstone_water"
+      },
+      "probability": 0.000153334
+    }
+  }
+}

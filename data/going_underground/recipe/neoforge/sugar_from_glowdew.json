@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "items": "minecraft:jigsaw",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.glowdew', 'italic': false }",
+        "minecraft:custom_model_data": 1050202,
+        "minecraft:rarity": "common"
+      }
+    },
+    {
+      "type": "neoforge:components",
+      "items": "minecraft:jigsaw",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.glowdew', 'italic': false }",
+        "minecraft:custom_model_data": 1050202,
+        "minecraft:rarity": "common"
+      }
+    }
+  ],
+  "result": {
+    "id": "minecraft:sugar"
+  }
+}

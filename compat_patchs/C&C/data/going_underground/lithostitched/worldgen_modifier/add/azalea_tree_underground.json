@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:add_features",
+  "biomes": "minecraft:lush_caves",
+  "features": "going_underground:azalea_tree_underground",
+  "step": "top_layer_modification"
+}

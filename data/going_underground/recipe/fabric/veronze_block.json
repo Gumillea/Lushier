@@ -1,0 +1,44 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:all_mods_loaded",
+        "values": [
+          "connector"
+        ]
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "fabric:type": "fabric:components",
+      "base": {
+        "item": "minecraft:structure_block"
+      },
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_ingot', 'italic': false }",
+        "minecraft:custom_model_data": 1050201,
+        "minecraft:rarity": "common"
+      },
+      "strict": true
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "minecraft:structure_void",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_block', 'color': '#60f885', 'italic': false }",
+      "minecraft:custom_model_data": 1050400,
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

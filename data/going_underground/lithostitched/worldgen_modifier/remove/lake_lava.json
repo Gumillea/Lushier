@@ -1,0 +1,9 @@
+{
+  "type": "lithostitched:remove_features",
+  "biomes": "minecraft:lush_caves",
+  "features":     [
+    "minecraft:lake_lava_underground",
+    "minecraft:lake_lava_surface"
+  ],
+  "step": "lakes"
+}

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "going_underground:shipwreck",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1857429317,
+    "separation": 12,
+    "spacing": 20,
+    "spread_type": "triangular"
+  }
+}

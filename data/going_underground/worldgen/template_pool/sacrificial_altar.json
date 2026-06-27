@@ -1,0 +1,23 @@
+{
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "going_underground:sacrificial_altar/copper",
+        "processors": "going_underground:sacrificial_altar/copper",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "going_underground:sacrificial_altar/iron",
+        "processors": "going_underground:sacrificial_altar/iron",
+        "projection": "rigid"
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

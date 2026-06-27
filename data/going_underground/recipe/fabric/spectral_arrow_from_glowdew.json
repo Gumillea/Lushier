@@ -1,0 +1,35 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:all_mods_loaded",
+        "values": [
+          "connector"
+        ]
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:arrow"
+    },
+    {
+      "fabric:type": "fabric:components",
+      "base": {
+        "item": "minecraft:jigsaw"
+      },
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.glowdew', 'italic': false }",
+        "minecraft:custom_model_data": 1050202,
+        "minecraft:rarity": "common"
+      },
+      "strict": true
+    }
+  ],
+  "result": {
+    "id": "minecraft:spectral_arrow"
+  }
+}

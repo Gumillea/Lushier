@@ -1,0 +1,10 @@
+{
+  "comparator_output": 3,
+  "description": {
+    "translate": "jukebox_song.going_underground.butterfly"
+  },
+  "length_in_seconds": 117.0,
+  "sound_event": {
+    "sound_id": "going_underground:butterfly"
+  }
+}

@@ -1,0 +1,1 @@
+execute as @a if items entity @s weapon *[minecraft:enchantments~[{enchantments:"going_underground:germination"}]] if predicate going_underground:light_check run function going_underground:germination/repair

@@ -1,0 +1,41 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:all_mods_loaded",
+        "values": [
+          "connector"
+        ]
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "G":        {
+      "fabric:type": "fabric:components",
+      "base": {
+        "item": "minecraft:jigsaw"
+      },
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.glowdew', 'italic': false }",
+        "minecraft:custom_model_data": 1050202,
+        "minecraft:rarity": "common"
+      },
+      "strict": true
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "RRR",
+    "RGR",
+    "RRR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:redstone_lamp"
+  }
+}

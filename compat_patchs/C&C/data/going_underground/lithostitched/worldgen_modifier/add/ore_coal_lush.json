@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:add_features",
+  "biomes": "minecraft:lush_caves",
+  "features": "going_underground:ore_coal_lush",
+  "step": "underground_ores"
+}

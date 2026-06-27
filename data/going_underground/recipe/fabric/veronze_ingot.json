@@ -1,0 +1,79 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:all_mods_loaded",
+        "values": [
+          "connector"
+        ]
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "fabric:type": "fabric:components",
+      "base": {
+        "item": "minecraft:structure_block"
+      },
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.ancient_corallite', 'italic': false }",
+        "minecraft:custom_model_data": 1050200,
+        "minecraft:rarity": "common"
+      },
+      "strict": true
+    },
+    {
+      "fabric:type": "fabric:components",
+      "base": {
+        "item": "minecraft:structure_block"
+      },
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.ancient_corallite', 'italic': false }",
+        "minecraft:custom_model_data": 1050200,
+        "minecraft:rarity": "common"
+      },
+      "strict": true
+    },
+    {
+      "fabric:type": "fabric:components",
+      "base": {
+        "item": "minecraft:structure_block"
+      },
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.ancient_corallite', 'italic': false }",
+        "minecraft:custom_model_data": 1050200,
+        "minecraft:rarity": "common"
+      },
+      "strict": true
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    }
+  ],
+  "result": {
+    "id": "minecraft:structure_block",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_ingot', 'italic': false }",
+      "minecraft:custom_model_data": 1050201,
+      "minecraft:rarity": "common"
+    }
+  }
+}

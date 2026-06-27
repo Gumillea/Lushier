@@ -1,0 +1,31 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "minecraft:big_dripleaf"
+    },
+    {
+      "tag": "c:foods/safe_raw_fish"
+    },
+    {
+      "item": "minecraft:glow_lichen"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "id": "minecraft:structure_block",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.dripleaf_roll', 'italic': false }",
+      "minecraft:custom_model_data": 1050101,
+      "minecraft:food": {
+        "nutrition": 6,
+        "saturation": 1.2,
+        "can_always_eat": false
+      },
+      "minecraft:rarity": "common",
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

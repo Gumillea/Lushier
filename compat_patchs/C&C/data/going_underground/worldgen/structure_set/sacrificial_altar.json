@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "going_underground:sacrificial_altar",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 927514608,
+    "separation": 12,
+    "spacing": 20,
+    "spread_type": "triangular"
+  }
+}

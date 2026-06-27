@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "type": "neoforge:components",
+      "items": "minecraft:jigsaw",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.glowdew', 'italic': false }",
+        "minecraft:custom_model_data": 1050202,
+        "minecraft:rarity": "common"
+      }
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:snowball",
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.flareball', 'italic': false }",
+      "minecraft:custom_model_data": 1050203,
+      "minecraft:rarity": "common"
+    }
+  }
+}

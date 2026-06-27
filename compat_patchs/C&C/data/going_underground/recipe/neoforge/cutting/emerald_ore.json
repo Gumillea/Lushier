@@ -1,0 +1,38 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:emerald_ore"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "minecraft:emerald"
+      }
+    },
+    {
+      "item": {
+        "id": "minecraft:structure_block",
+        "count": 1,
+        "components": {
+          "minecraft:item_name": "{ 'translate': 'item.going_underground.ancient_corallite', 'italic': false }",
+          "minecraft:custom_model_data": 1050200,
+          "minecraft:rarity": "common",
+          "minecraft:max_stack_size": 64
+        }
+      },
+      "chance": 0.7
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:item_ability",
+      "action": "pickaxe_dig"
+    },
+    {
+      "tag": "minecraft:pickaxes"
+    }
+  ]
+}

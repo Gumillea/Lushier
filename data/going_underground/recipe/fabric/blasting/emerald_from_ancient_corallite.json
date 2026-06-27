@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:all_mods_loaded",
+        "values": [
+          "connector"
+        ]
+      }
+    }
+  ],
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 400,
+  "experience": 1.5,
+  "ingredient":         {
+    "fabric:type": "fabric:components",
+    "base": {
+      "item": "minecraft:structure_block"
+    },
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.ancient_corallite', 'italic': false }",
+      "minecraft:custom_model_data": 1050200,
+      "minecraft:rarity": "common"
+    },
+    "strict": true
+  },
+  "result": {
+    "id": "minecraft:emerald"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "type": "neoforge:components",
+      "items": "minecraft:structure_block",
+      "components": {
+        "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_ingot', 'italic': false }",
+        "minecraft:custom_model_data": 1050201,
+        "minecraft:rarity": "common"
+      }
+    },
+    "X": {
+      "item": "minecraft:golden_apple"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#X#",
+    " # "
+  ],
+  "result": {
+    "id": "minecraft:structure_block",
+    "count": 2,
+    "components": {
+      "minecraft:item_name": "{ 'translate': 'item.going_underground.veronze_apple', 'color': '#60f885', 'italic': false }",
+      "minecraft:custom_model_data": 1050105,
+      "minecraft:food": {
+        "nutrition": 4,
+        "saturation": 2.4,
+        "can_always_eat": true,
+        "effects": [
+          {
+            "effect": {
+              "id": "minecraft:haste",
+              "amplifier": 1,
+              "duration": 2400
+            }
+          },
+          {
+            "effect": {
+              "id": "minecraft:luck",
+              "amplifier": 0,
+              "duration": 2400
+            }
+          },
+          {
+            "effect": {
+              "id": "minecraft:weakness",
+              "amplifier": 0,
+              "duration": 2400
+            }
+          }
+        ]
+      },
+      "minecraft:rarity": "rare",
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

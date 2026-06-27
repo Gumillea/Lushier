@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:add_features",
+  "biomes": "minecraft:lush_caves",
+  "features": "going_underground:huge_mushroom_underground",
+  "step": "vegetal_decoration"
+}

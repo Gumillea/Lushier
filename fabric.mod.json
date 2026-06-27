@@ -1,0 +1,21 @@
+{
+    "schemaVersion": 1,
+    "id": "going_underground",
+    "version": "1.0.0",
+    "name": "Lushier",
+    "description": "An overhaul for the Lush Caves. New structures, new tools, and new adventures.",
+    "authors": [
+        "Gumillea"
+    ],
+    "license": "MIT",
+    "icon": "pack.png",
+    "environment": "*",
+    "entrypoints": {},
+    "mixins": [],
+    "depends": {
+        "fabricloader": ">=0.12.7",
+        "fabric-api-base": "*",
+        "minecraft": ">=1.21",
+        "lithostitched": ">=1.7.9"
+    }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:add_features",
+  "biomes": "minecraft:lush_caves",
+  "features": "going_underground:sea_pickle_lush",
+  "step": "top_layer_modification"
+}

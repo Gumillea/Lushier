@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "used_oak_planks": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:tuff_slab"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "going_underground:veronze_block/slab/start"
+  }
+}
